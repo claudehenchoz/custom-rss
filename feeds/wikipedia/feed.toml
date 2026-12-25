@@ -1,0 +1,14 @@
+title = "Wikipedia - Daily Features & News"
+description = "Wikipedia's In The News, Featured Article, and Top 10 Most Read."
+link = "https://en.wikipedia.org/wiki/Main_Page"
+self_url = "https://claudehenchoz.github.io/custom-rss/feeds/wikipedia/feed.xml"
+language = "en"
+ttl = 60
+max_items = 100
+
+[schedule]
+every = "hour"
+
+[job]
+api_url = "https://api.wikimedia.org/feed/v1/wikipedia/en/featured"
+most_read_limit = 10

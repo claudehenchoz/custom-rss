@@ -12,6 +12,7 @@ writes, and the CLI.
 | Zurich financial services news | <https://claudehenchoz.github.io/custom-rss/feeds/zurich-finance/feed.xml> | Every hour |
 | New on Game Pass Ultimate (PC, CH) | <https://claudehenchoz.github.io/custom-rss/feeds/gamepass/feed.xml> | Every day from `03:00` UTC |
 | SBB Resale: new items for sale | <https://claudehenchoz.github.io/custom-rss/feeds/sbb-resale/feed.xml> | Every hour |
+| Wikipedia: daily features and news | <https://claudehenchoz.github.io/custom-rss/feeds/wikipedia/feed.xml> | Every hour |
 
 GitHub Pages serves the committed `feeds/<slug>/feed.xml` files. Raw
 `raw.githubusercontent.com` URLs return `text/plain` and are only fallback
