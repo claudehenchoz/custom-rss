@@ -9,7 +9,25 @@
     <generator>custom-rss/1.0</generator>
     <atom:link rel="self" type="application/rss+xml" href="https://claudehenchoz.github.io/custom-rss/feeds/zurich-finance/feed.xml" />
     <item>
-      <title>Packt die UBS ihre Koffer? Warum der Flirt mit dem Ausland ein Flirt bleiben dürfte</title>
+      <title>Preise ändern sich heute schneller denn je. Das zwingt Notenbanken zum Umdenken</title>
+      <link>https://www.nzz.ch/wirtschaft/preise-aendern-sich-heute-schneller-denn-je-das-zwingt-notenbanken-zum-umdenken-ld.10095216</link>
+      <description>Die Schweizerische Nationalbank hat den Leitzins diesen Monat bei null belassen. Eine neue Forschungsarbeit zeigt jedoch, dass die Zentralbanken rascher auf eine Ausbreitung der Inflation reagieren sollten.</description>
+      <pubDate>Mon, 28 Dec 2026 04:30:00 GMT</pubDate>
+      <guid isPermaLink="true">https://www.nzz.ch/wirtschaft/preise-aendern-sich-heute-schneller-denn-je-das-zwingt-notenbanken-zum-umdenken-ld.10095216</guid>
+      <source url="https://www.nzz.ch/wirtschaft.rss">NZZ Wirtschaft</source>
+      <media:thumbnail url="https://img-msp-prod.nzz.ch/2026/12/10/5ffce28a-be95-4c88-9aee-17e25e8bceba.jpg?width=200&amp;height=200&amp;fit=bounds&amp;quality=75&amp;auto=webp&amp;crop=587,587,x2685,y1080" width="200" height="200" />
+    </item>
+    <item>
+      <title>Die fünf grössten Gewinner und Verlierer an der Schweizer Börse</title>
+      <link>https://www.20min.ch/story/tops-und-flops-die-fuenf-groessten-gewinner-und-verlierer-an-der-schweizer-boerse-103692249</link>
+      <description>Der Kurs der Toggenburger Firma Gurit hat sich in diesem Jahr mehr als vervierfacht. Die Aktie von Mindmaze Therapeutics verlor fast 95 Prozent an Wert.</description>
+      <pubDate>Mon, 28 Dec 2026 03:48:34 GMT</pubDate>
+      <guid isPermaLink="true">https://www.20min.ch/story/tops-und-flops-die-fuenf-groessten-gewinner-und-verlierer-an-der-schweizer-boerse-103692249</guid>
+      <source url="https://partner-feeds.20min.ch/rss/20minuten/wirtschaft">20 Minuten Wirtschaft</source>
+      <media:thumbnail url="https://media.20min.ch/6/image/2023/12/21/ecf716dd-845f-4c8e-9929-8e6c40f63fcd.jpeg?s=9a29f976ec8aef86bf18920de9f928d6" />
+    </item>
+    <item>
+      <title>Wegen scharfen Regularien: Verlässt die UBS bald die Schweiz?</title>
       <link>https://www.nzz.ch/wirtschaft/packt-die-ubs-ihre-koffer-warum-der-flirt-mit-dem-ausland-ein-flirt-bleiben-duerfte-ld.10101082</link>
       <description>Die Grossbank musste dieses Jahr im Parlament eine empfindliche Niederlage in der Kapitalfrage einstecken. Nun geht es darum, wie sie sich am besten auf das neue Regime einstellt.</description>
       <pubDate>Sun, 27 Dec 2026 04:30:00 GMT</pubDate>
