@@ -9,6 +9,15 @@
     <generator>custom-rss/1.0</generator>
     <atom:link rel="self" type="application/rss+xml" href="https://claudehenchoz.github.io/custom-rss/feeds/zurich-finance/feed.xml" />
     <item>
+      <title>MELDUNGEN WIRTSCHAFT - Julius Bär schliesst Vergleich mit Madoff-Geschädigten</title>
+      <link>https://www.nzz.ch/wirtschaft/nun-ist-es-offiziell-spanier-hernandez-de-cos-wird-neuer-ezb-praesident-ld.10094736</link>
+      <description>Die neuesten Meldungen aus der Wirtschaft.</description>
+      <pubDate>Wed, 30 Dec 2026 09:59:47 GMT</pubDate>
+      <guid isPermaLink="true">https://www.nzz.ch/wirtschaft/nun-ist-es-offiziell-spanier-hernandez-de-cos-wird-neuer-ezb-praesident-ld.10094736</guid>
+      <source url="https://www.nzz.ch/wirtschaft.rss">NZZ Wirtschaft</source>
+      <media:thumbnail url="https://img-msp-prod.nzz.ch/2026/06/29/08f3fc24-e138-40c6-bde9-82bf7b8fe3fd.jpg?width=200&amp;height=200&amp;fit=bounds&amp;quality=75&amp;auto=webp&amp;crop=3000,3000,x750,y0" width="200" height="200" />
+    </item>
+    <item>
       <title>Vontobel-Manager gibt «Bloomberg»-Interview im Après-Ski-Pulli</title>
       <link>https://www.20min.ch/story/total-deplatziert-vontobel-manager-gibt-bloomberg-interview-im-apres-ski-pulli-103693410</link>
       <description>Dan Scott schaltet sich an Heiligabend im Freizeitlook zum Finanzinterview dazu. Stilexperte Jeroen van Rooijen erklärt, warum er den Auftritt schräg findet.</description>
@@ -79,15 +88,6 @@
       <guid isPermaLink="true">https://www.20min.ch/story/abrupter-abgang-fisch-stinkt-vom-kopf-her-bankenexperte-ordnet-zkb-knall-ein-103690032</guid>
       <source url="https://partner-feeds.20min.ch/rss/20minuten/wirtschaft">20 Minuten Wirtschaft</source>
       <media:thumbnail url="https://image.20min.ch/2026/12/22/452faacc-7251-45a1-b4e6-b1a43aacd245.jpg?s=3a2c81aac91a14cc25c4c98768c8338b" />
-    </item>
-    <item>
-      <title>MELDUNGEN WIRTSCHAFT - Florence Schnydrig Moser verlässt die ZKB +++ Milliardendeal zwischen Meyer Werft und MSC Cruises</title>
-      <link>https://www.nzz.ch/wirtschaft/nun-ist-es-offiziell-spanier-hernandez-de-cos-wird-neuer-ezb-praesident-ld.10094736</link>
-      <description>Die neuesten Meldungen aus der Wirtschaft.</description>
-      <pubDate>Tue, 22 Dec 2026 09:01:15 GMT</pubDate>
-      <guid isPermaLink="true">https://www.nzz.ch/wirtschaft/nun-ist-es-offiziell-spanier-hernandez-de-cos-wird-neuer-ezb-praesident-ld.10094736</guid>
-      <source url="https://www.nzz.ch/wirtschaft.rss">NZZ Wirtschaft</source>
-      <media:thumbnail url="https://img-msp-prod.nzz.ch/2026/06/29/08f3fc24-e138-40c6-bde9-82bf7b8fe3fd.jpg?width=200&amp;height=200&amp;fit=bounds&amp;quality=75&amp;auto=webp&amp;crop=3000,3000,x750,y0" width="200" height="200" />
     </item>
     <item>
       <title>Florence Schnydrig Moser verlässt die ZKB per sofort</title>
